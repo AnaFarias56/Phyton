@@ -1,0 +1,26 @@
+[
+    {
+        "codigo": "2525",
+        "nome": "celular",
+        "quantidade": 200,
+        "valor": 2500
+    },
+    {
+        "codigo": "2502",
+        "nome": "mouse",
+        "quantidade": 30,
+        "valor": 500
+    },
+    {
+        "codigo": "1026",
+        "nome": "teclado",
+        "quantidade": "1000",
+        "valor": "65"
+    },
+    {
+        "codigo": "0002",
+        "nome": "Capinha",
+        "quantidade": 300,
+        "valor": 20
+    }
+]
